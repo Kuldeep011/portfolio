@@ -91,7 +91,7 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: 22px;
 }
 
 .nav-link {
@@ -621,6 +621,155 @@ section {
     line-height: 1.6;
 }
 
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.project-bullets,
+.experience-bullets {
+    color: var(--text-gray);
+    margin: 0 0 20px 18px;
+    line-height: 1.7;
+}
+
+.project-bullets li,
+.experience-bullets li {
+    margin-bottom: 10px;
+}
+
+/* ===== Experience Card ===== */
+.experience-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    background: var(--glass-bg);
+    border: 2px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 35px;
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
+}
+
+.experience-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+    box-shadow: 0 20px 60px rgba(168, 85, 247, 0.2);
+}
+
+.experience-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.experience-icon {
+    width: 56px;
+    height: 56px;
+    min-width: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.4rem;
+    box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+}
+
+.experience-meta {
+    flex: 1;
+    min-width: 220px;
+}
+
+.experience-meta h3 {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.experience-meta h4 {
+    font-size: 1.05rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.experience-location {
+    color: var(--text-gray);
+    font-size: 0.9rem;
+}
+
+/* ===== Certifications & Education Sections ===== */
+.certifications-section {
+    background: transparent;
+}
+
+.education-section {
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.info-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: var(--glass-bg);
+    border: 2px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 28px;
+    backdrop-filter: blur(10px);
+    transition: var(--transition);
+}
+
+.info-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-5px);
+}
+
+.info-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.3rem;
+}
+
+.info-body h3 {
+    font-size: 1.15rem;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.info-body h4 {
+    font-size: 0.95rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.info-body p {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+}
+
 /* ===== Contact Section ===== */
 .contact-content {
     display: grid;
@@ -895,6 +1044,14 @@ section {
 
     .skills-grid {
         grid-template-columns: 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card {
+        padding: 24px;
     }
 
     .projects-grid {
